@@ -1,0 +1,163 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>ScanApp – Polityka prywatności</title>
+<style>
+:root{--bg:#fbf8f3;--fg:#2b2236;--muted:#6b5f78;--accent:#5b3fb3;--line:#e3dcef}
+@media (prefers-color-scheme:dark){:root{--bg:#17141c;--fg:#ece6f5;--muted:#b3a8c4;--accent:#b9a4ff;--line:#2f2939}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}a{color:var(--accent)}
+h1{font-size:1.9rem;line-height:1.25}h2{margin-top:2rem;font-size:1.25rem}
+table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+nav{font-size:.95rem;color:var(--muted);margin-bottom:16px}footer{margin-top:48px;color:var(--muted);font-size:.9rem}
+</style></head><body><main><nav><a href="/scanapp/">ScanApp</a> · Polski · <a href="/scanapp/privacy/en/">English</a></nav><h1>Polityka prywatności aplikacji ScanApp</h1>
+<p><strong>Obowiązuje od:</strong> 27 listopada 2026 r. · <strong>Wersja aplikacji:</strong> 1.3.0</p>
+<h2>1. Kto odpowiada za Twoje dane</h2>
+<p>Administratorem jest <strong>Michał Ladziński</strong> („my”), twórca aplikacji ScanApp.
+Kontakt w sprawach prywatności: <strong>mladzin@gmail.com</strong>.</p>
+<h2>2. Najważniejsze w skrócie</h2>
+<ul>
+<li>ScanApp działa <strong>na Twoim telefonie</strong>. Skany, zdjęcia stron, rozpoznany tekst (OCR), nazwy dokumentów
+  i foldery są zapisywane <strong>wyłącznie w pamięci aplikacji na urządzeniu</strong>.</li>
+<li><strong>Nie wysyłamy</strong> Twoich dokumentów nigdzie: nie mamy serwera, konta użytkownika ani synchronizacji z chmurą.
+  Aplikacja nie tworzy kopii zapasowych w chmurze Google (kopie systemowe są wyłączone).</li>
+<li>My (deweloper) <strong>nie zbieramy</strong> statystyk ani analityki i nie mamy dostępu do Twoich dokumentów.</li>
+<li>Aplikacja korzysta z internetu wyłącznie na potrzeby reklam, okna zgody (pkt 5) i subskrypcji „Bez reklam” w Google Play (pkt 4).</li>
+<li>Treść dokumentów nigdy nie opuszcza urządzenia przez aplikację. Komponenty Google (Usługi Google Play,
+  ML Kit) mogą przetwarzać dane diagnostyczne na zasadach Google – patrz pkt 3.</li>
+</ul>
+<h2>3. Jakie dane są przetwarzane na urządzeniu i po co</h2>
+<table>
+<thead>
+<tr>
+<th>Dane</th>
+<th>Cel</th>
+<th>Gdzie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Obrazy zeskanowanych stron (JPEG)</td>
+<td>Przechowywanie i wyświetlanie dokumentów</td>
+<td>Pamięć wewnętrzna aplikacji</td>
+</tr>
+<tr>
+<td>Tekst rozpoznany ze skanów (OCR)</td>
+<td>Wyszukiwanie po treści, automatyczna nazwa dokumentu</td>
+<td>Baza danych aplikacji na urządzeniu</td>
+</tr>
+<tr>
+<td>Nazwy, foldery, daty, ustawienia</td>
+<td>Porządkowanie dokumentów</td>
+<td>Baza danych / ustawienia na urządzeniu</td>
+</tr>
+</tbody>
+</table>
+<p>Rozpoznawanie tekstu odbywa się <strong>lokalnie</strong> (model Google ML Kit wbudowany w aplikację).</p>
+<p><strong>Skaner dokumentów</strong> jest dostarczany przez Usługi Google Play (Google ML Kit Document Scanner) i działa
+na urządzeniu – obraz z aparatu jest przetwarzany lokalnie i zwracany do aplikacji. Usługi Google Play mogą
+przy pierwszym użyciu pobrać moduł skanera (wymaga to wtedy połączenia z internetem po stronie Usług Google Play).</p>
+<p><strong>Dane diagnostyczne Google:</strong> według dokumentacji Google biblioteki ML Kit zbierają dane diagnostyczne i o użyciu
+(np. model i system urządzenia, nazwa i wersja aplikacji, identyfikatory instalacji, metryki wydajności, kody
+błędów – bez treści obrazów i rozpoznanego tekstu) i przesyłają je szyfrowane do Google. Aplikacja ScanApp nie ma
+ma dostęp do internetu, więc biblioteki ML Kit mogą te dane wysyłać bezpośrednio do Google – na zasadach <a href="https://policies.google.com/privacy">Polityki prywatności Google</a> i
+<a href="https://developers.google.com/ml-kit/terms">warunków ML Kit</a>.</p>
+<p><strong>Blokada aplikacji</strong> (opcjonalna) korzysta z blokady ekranu Twojego telefonu (odcisk palca, twarz, PIN).
+Dane biometryczne obsługuje wyłącznie system Android – aplikacja nigdy ich nie otrzymuje.</p>
+<p><strong>Udostępnianie:</strong> gdy sam(a) wybierzesz „Udostępnij” lub „Zapisz w Pobranych”, plik PDF/JPG trafia do
+wskazanej przez Ciebie aplikacji lub folderu. Od tego momentu obowiązują zasady tamtej aplikacji/usługi,
+a plik zapisany w Pobranych lub przekazany innej aplikacji <strong>pozostaje</strong> tam także po odinstalowaniu ScanApp.
+Tymczasowe kopie do udostępniania (w pamięci podręcznej aplikacji) są usuwane przy uruchomieniu aplikacji,
+gdy są starsze niż 24 godziny, oraz razem z aplikacją.</p>
+<h2>4. Subskrypcja „Bez reklam” (Google Play)</h2>
+<p>Opcjonalna subskrypcja <strong>„Bez reklam”</strong> (miesięczna lub roczna, odnawiana automatycznie do czasu anulowania
+w Google Play) wyłącza reklamy w aplikacji. Jest obsługiwana w całości przez <strong>Google Play</strong>.
+Nie otrzymujemy danych Twojej karty ani konta płatniczego. Aplikacja otrzymuje od Google Play dane zakupu
+(m.in. identyfikator produktu, token i numer zamówienia, czas i status zakupu), używa ich wyłącznie na
+urządzeniu do potwierdzenia zakupu i nie wysyła ich nigdzie. Płatności podlegają
+<a href="https://play.google.com/about/play-terms/">Warunkom korzystania z Google Play</a> i
+<a href="https://policies.google.com/privacy">Polityce prywatności Google</a>. W Konsoli Google Play mamy dostęp do
+raportów sprzedaży, które mogą zawierać numery zamówień, daty, kwoty i kraj kupującego (bez imienia, adresu
+e-mail i danych karty). Raporty przechowujemy na potrzeby rozliczeń podatkowych do upływu terminu przedawnienia
+(5 lat od końca roku, w którym upłynął termin płatności podatku).</p>
+<h2>5. Reklamy (Google AdMob)</h2>
+<p>Aplikacja wyświetla jeden baner reklamowy dostarczany przez <strong>Google AdMob</strong> (Google Ireland Limited).
+W tym celu Google może przetwarzać:
+- adres IP (także do określenia przybliżonej lokalizacji – kraj/region),
+- identyfikatory urządzenia: identyfikator reklamowy Androida, App Set ID,
+- informacje o interakcjach z reklamą (wyświetlenia, kliknięcia) i dane diagnostyczne,
+- informacje o urządzeniu i aplikacji (model, wersja systemu, język).</p>
+<p>Cele: wyświetlanie reklam i pomiar ich skuteczności, zapobieganie oszustwom i nadużyciom, a za Twoją zgodą –
+personalizacja reklam. Firmy trzecie (w tym Google) mogą odczytywać i zapisywać informacje na urządzeniu
+(identyfikatory) w tych celach. Więcej:
+<a href="https://policies.google.com/technologies/partner-sites">Jak Google wykorzystuje informacje z witryn i aplikacji, które korzystają z jego usług</a>.</p>
+<p><strong>Zgoda (EOG, Wielka Brytania, Szwajcaria):</strong> przy pierwszym uruchomieniu wyświetlamy okno zgody (Google
+User Messaging Platform, zgodne z IAB TCF). Jeśli nie wyrazisz wymaganej zgody, aplikacja działa normalnie,
+ale <strong>nie wysyła żądań reklam</strong>. Przy aktywnej subskrypcji „Bez reklam” aplikacja również nie wysyła żądań reklam. Zgodę możesz w każdej chwili zmienić lub wycofać:
+<strong>Ustawienia → Ustawienia prywatności reklam</strong>. Identyfikator reklamowy możesz
+zresetować lub usunąć w ustawieniach systemu Android (Prywatność → Reklamy).</p>
+<p>Nie przekazujemy Google żadnej treści Twoich dokumentów. Google może przekazywać dane poza EOG na podstawie
+standardowych klauzul umownych – szczegóły w polityce prywatności Google.</p>
+<h2>6. Podstawy prawne (RODO)</h2>
+<ul>
+<li>Dokumenty, które skanujesz (mogą zawierać także dane innych osób lub dane o zdrowiu, np. wyniki badań),
+  są przetwarzane wyłącznie na Twoim urządzeniu, z Twojej inicjatywy i pod Twoją kontrolą. Nie mamy do nich
+  dostępu, nie otrzymujemy ich i nie decydujemy o celach ich przetwarzania – dlatego nie jesteśmy wobec nich
+  administratorem; to Ty decydujesz, co skanujesz, komu udostępniasz i kiedy usuwasz.</li>
+<li>Korespondencja z nami – prawnie uzasadniony interes w udzieleniu odpowiedzi (art. 6 ust. 1 lit. f).</li>
+<li>Rozliczenia subskrypcji – obowiązek prawny (art. 6 ust. 1 lit. c).</li>
+<li>Wyświetlanie reklam i dostęp do informacji na urządzeniu – zgoda (art. 6 ust. 1 lit. a RODO
+  oraz art. 399 Prawa komunikacji elektronicznej). Google przetwarza dane reklamowe także jako odrębny administrator
+  na zasadach swojej polityki prywatności (np. zapobieganie oszustwom).</li>
+</ul>
+<h2>7. Jak długo</h2>
+<ul>
+<li>Dokumenty: do czasu ich usunięcia w aplikacji albo odinstalowania aplikacji (usunięcie aplikacji usuwa
+  wszystkie jej dane; nie ma kopii w chmurze – <strong>zrób kopię ważnych dokumentów przez „Udostępnij/Zapisz”</strong>).</li>
+<li>E-maile do nas: do zakończenia sprawy, nie dłużej niż 2 lata. Odbiorcą jest dostawca poczty (Google, Gmail),
+  który może przetwarzać dane poza EOG na podstawie standardowych klauzul umownych.</li>
+<li>Strona z tą polityką jest hostowana w GitHub Pages (GitHub, Inc.), który może zapisywać adres IP odwiedzających
+  w celach bezpieczeństwa na zasadach <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">oświadczenia o prywatności GitHub</a>;
+  nie mamy dostępu do tych logów.</li>
+<li>Dane przetwarzane przez Google – według polityki Google.</li>
+</ul>
+<h2>8. Twoje prawa</h2>
+<p>Masz prawo do dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia,
+sprzeciwu oraz wycofania zgody w dowolnym momencie (bez wpływu na zgodność z prawem wcześniejszego
+przetwarzania). W sprawie danych, które przetwarzamy my (korespondencja e-mail, raporty sprzedaży),
+napisz na adres z pkt 1 – odpowiemy w ciągu miesiąca. Dokumenty na urządzeniu usuwasz sam(a) w aplikacji
+(to odrębna czynność – nie mamy do nich dostępu). W sprawie danych przetwarzanych przez Google (Usługi Google Play,
+ML Kit, Google Play, AdMob) zwróć się do Google. Masz też prawo wnieść skargę do Prezesa Urzędu Ochrony
+Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, uodo.gov.pl).</p>
+<h2>9. Uprawnienia aplikacji</h2>
+<ul>
+<li>Biometria – opcjonalna blokada aplikacji (obsługiwana przez system).</li>
+<li>Płatności Google Play (<code>com.android.vending.BILLING</code>).</li>
+<li>Internet, stan sieci, identyfikator reklamowy – na potrzeby reklam i okna zgody; przy dostępie
+  do internetu także biblioteki ML Kit mogą wysyłać dane diagnostyczne (pkt 3).</li>
+<li>Aparat: aplikacja <strong>nie</strong> prosi o dostęp do aparatu – zdjęcia wykonuje skaner Usług Google Play.</li>
+</ul>
+<h2>10. Dzieci</h2>
+<p>Aplikacja jest przeznaczona dla osób dorosłych (grupa docelowa w Google Play: 18+), nie jest skierowana
+do dzieci i nie zbieramy świadomie ich danych.</p>
+<h2>11. Zmiany</h2>
+<p>O istotnych zmianach poinformujemy w opisie aktualizacji aplikacji. Aktualna wersja jest zawsze pod tym adresem.</p>
+<hr />
+<h2>Załącznik: Regulamin</h2>
+<ol>
+<li>ScanApp udostępnia Michał Ladziński, kontakt: mladzin@gmail.com.</li>
+<li>Aplikacja jest bezpłatna i wyświetla jeden baner reklamowy na ekranie listy dokumentów. Wszystkie funkcje są
+   dostępne bez opłat.</li>
+<li>Opcjonalna subskrypcja „Bez reklam” (miesięczna lub roczna, cena widoczna w aplikacji i w Google Play przed
+   zakupem) wyłącza reklamy. Odnawia się automatycznie do czasu anulowania; anulujesz ją w Google Play
+   (Płatności i subskrypcje). Płatności, odstąpienie od umowy i zwroty – na zasadach Google Play oraz przepisów
+   o prawach konsumenta.</li>
+<li>Wymagania: Android 7.0 lub nowszy, Usługi Google Play (skaner); interfejs po polsku.</li>
+<li>Dokumenty są przechowywane wyłącznie na urządzeniu użytkownika; użytkownik odpowiada za ich kopie zapasowe
+   (aplikacja nie tworzy kopii w chmurze; odinstalowanie usuwa dokumenty).</li>
+<li>Reklamacje dotyczące działania aplikacji: e-mail powyżej, odpowiedź w ciągu 14 dni. Konsumentowi przysługują
+   uprawnienia z ustawy o prawach konsumenta dotyczące treści i usług cyfrowych.</li>
+<li>Aplikacja otrzymuje aktualizacje, w tym aktualizacje zabezpieczeń, przez Google Play przez okres, którego
+   konsument może rozsądnie oczekiwać.</li>
+<li>Postanowienia regulaminu nie wyłączają ani nie ograniczają praw konsumenta wynikających z bezwzględnie
+   obowiązujących przepisów.</li>
+</ol>
+<footer>ScanApp · Michał Ladziński · <a href="mailto:mladzin@gmail.com">mladzin@gmail.com</a></footer></main></body></html>
