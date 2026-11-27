@@ -9,7 +9,7 @@ h1{font-size:1.9rem;line-height:1.25}h2{margin-top:2rem;font-size:1.25rem}
 table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 nav{font-size:.95rem;color:var(--muted);margin-bottom:16px}footer{margin-top:48px;color:var(--muted);font-size:.9rem}
 </style></head><body><main><nav><a href="/scanapp/">ScanApp</a> · Polski · <a href="/scanapp/privacy/en/">English</a></nav><h1>Polityka prywatności aplikacji ScanApp</h1>
-<p><strong>Obowiązuje od:</strong> 27 listopada 2026 r. · <strong>Wersja aplikacji:</strong> 1.3.0</p>
+<p><strong>Obowiązuje od:</strong> 27 listopada 2026 r. · <strong>Wersja aplikacji:</strong> 1.4.0</p>
 <h2>1. Kto odpowiada za Twoje dane</h2>
 <p>Administratorem jest <strong>Michał Ladziński</strong> („my”), twórca aplikacji ScanApp.
 Kontakt w sprawach prywatności: <strong>mladzin@gmail.com</strong>.</p>
@@ -18,10 +18,12 @@ Kontakt w sprawach prywatności: <strong>mladzin@gmail.com</strong>.</p>
 <li>ScanApp działa <strong>na Twoim telefonie</strong>. Skany, zdjęcia stron, rozpoznany tekst (OCR), nazwy dokumentów
   i foldery są zapisywane <strong>wyłącznie w pamięci aplikacji na urządzeniu</strong>.</li>
 <li><strong>Nie wysyłamy</strong> Twoich dokumentów nigdzie: nie mamy serwera, konta użytkownika ani synchronizacji z chmurą.
-  Aplikacja nie tworzy kopii zapasowych w chmurze Google (kopie systemowe są wyłączone).</li>
+  Aplikacja nie tworzy kopii zapasowych w chmurze Google (kopie systemowe są wyłączone). Kopię zapasową
+  (plik ZIP) możesz utworzyć sam(a) w Ustawieniach i zapisać tam, gdzie wybierzesz – patrz pkt 3.</li>
 <li>My (deweloper) <strong>nie zbieramy</strong> statystyk ani analityki i nie mamy dostępu do Twoich dokumentów.</li>
 <li>Aplikacja korzysta z internetu wyłącznie na potrzeby reklam, okna zgody (pkt 5), subskrypcji „Bez reklam” w Google Play (pkt 4) oraz jednorazowego pobrania modelu rozpoznawania tekstu dla niektórych alfabetów (pkt 3).</li>
-<li>Treść dokumentów nigdy nie opuszcza urządzenia przez aplikację. Komponenty Google (Usługi Google Play,
+<li>Treść dokumentów nigdy nie opuszcza urządzenia przez aplikację bez Twojego działania: eksport (udostępnianie,
+  „Zapisz jako…”, druk, kopiowanie tekstu) i kopię zapasową uruchamiasz wyłącznie Ty. Komponenty Google (Usługi Google Play,
   ML Kit) mogą przetwarzać dane diagnostyczne na zasadach Google – patrz pkt 3.</li>
 </ul>
 <h2>3. Jakie dane są przetwarzane na urządzeniu i po co</h2>
@@ -49,6 +51,21 @@ Kontakt w sprawach prywatności: <strong>mladzin@gmail.com</strong>.</p>
 <td>Porządkowanie dokumentów</td>
 <td>Baza danych / ustawienia na urządzeniu</td>
 </tr>
+<tr>
+<td>Oryginały stron i lista zmian (obrót, kadr, filtr, podpis, tekst, zamazanie, zakreślenie)</td>
+<td>Edycja strony po zapisie z możliwością „Przywróć oryginał”</td>
+<td>Pamięć wewnętrzna i baza danych aplikacji</td>
+</tr>
+<tr>
+<td>Twoje podpisy (obrazy PNG, maks. 3)</td>
+<td>Wstawianie podpisu na stronę</td>
+<td>Pamięć wewnętrzna aplikacji</td>
+</tr>
+<tr>
+<td>Dokumenty w Koszu</td>
+<td>Możliwość przywrócenia usuniętego dokumentu</td>
+<td>Pamięć wewnętrzna aplikacji; trwałe usunięcie po 30 dniach albo wcześniej, gdy opróżnisz Kosz</td>
+</tr>
 </tbody>
 </table>
 <p>Rozpoznawanie tekstu odbywa się <strong>lokalnie, na telefonie</strong> – obraz strony ani rozpoznany tekst nigdzie nie są wysyłane.
@@ -60,19 +77,32 @@ przy pierwszym rozpoznawaniu w takim języku aplikacja pobiera model języka (ok
 widzi adres IP urządzenia – na zasadach <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">oświadczenia o prywatności GitHub</a>.</p>
 <p><strong>Skaner dokumentów</strong> jest dostarczany przez Usługi Google Play (Google ML Kit Document Scanner) i działa
 na urządzeniu – obraz z aparatu jest przetwarzany lokalnie i zwracany do aplikacji. Usługi Google Play mogą
-przy pierwszym użyciu pobrać moduł skanera (wymaga to wtedy połączenia z internetem po stronie Usług Google Play).</p>
+przy pierwszym użyciu pobrać moduł skanera (wymaga to wtedy połączenia z internetem po stronie Usług Google Play).
+Przycisk galerii w skanerze otwiera okno wyboru zdjęć Usług Google Play – aplikacja otrzymuje tylko zdjęcia, które
+wybierzesz (po przycięciu przez skaner), i nie ma dostępu do reszty galerii.</p>
+<p><strong>Import z innych aplikacji („Udostępnij → ScanApp”):</strong> gdy udostępnisz do ScanApp obrazy z innej aplikacji
+(np. galerii lub zrzut ekranu), aplikacja odczytuje wyłącznie przekazane pliki (jednorazowe uprawnienie nadane przez
+system), zapisuje ich kopie w pamięci aplikacji i niczego nie wysyła.</p>
 <p><strong>Dane diagnostyczne Google:</strong> według dokumentacji Google biblioteki ML Kit zbierają dane diagnostyczne i o użyciu
 (np. model i system urządzenia, nazwa i wersja aplikacji, identyfikatory instalacji, metryki wydajności, kody
-błędów – bez treści obrazów i rozpoznanego tekstu) i przesyłają je szyfrowane do Google. Aplikacja ScanApp nie ma
+błędów – bez treści obrazów i rozpoznanego tekstu) i przesyłają je szyfrowane do Google. Aplikacja ScanApp
 ma dostęp do internetu, więc biblioteki ML Kit mogą te dane wysyłać bezpośrednio do Google – na zasadach <a href="https://policies.google.com/privacy">Polityki prywatności Google</a> i
 <a href="https://developers.google.com/ml-kit/terms">warunków ML Kit</a>.</p>
 <p><strong>Blokada aplikacji</strong> (opcjonalna) korzysta z blokady ekranu Twojego telefonu (odcisk palca, twarz, PIN).
 Dane biometryczne obsługuje wyłącznie system Android – aplikacja nigdy ich nie otrzymuje.</p>
-<p><strong>Udostępnianie:</strong> gdy sam(a) wybierzesz „Udostępnij” lub „Zapisz w Pobranych”, plik PDF/JPG trafia do
-wskazanej przez Ciebie aplikacji lub folderu. Od tego momentu obowiązują zasady tamtej aplikacji/usługi,
+<p><strong>Udostępnianie i eksport:</strong> gdy sam(a) wybierzesz „Udostępnij”, „Pobrane”, „Zapisz jako…” lub „Drukuj”, plik
+PDF/JPG albo tekst trafia do wskazanej przez Ciebie aplikacji, folderu, dysku lub usługi drukowania (drukowanie
+obsługuje system Android i wybrana przez Ciebie usługa drukowania). Skopiowany tekst trafia do schowka systemowego
+(na Androidzie 13+ oznaczony jako poufny, więc system nie pokazuje jego podglądu). Od tego momentu obowiązują zasady tamtej aplikacji/usługi,
 a plik zapisany w Pobranych lub przekazany innej aplikacji <strong>pozostaje</strong> tam także po odinstalowaniu ScanApp.
 Tymczasowe kopie do udostępniania (w pamięci podręcznej aplikacji) są usuwane przy uruchomieniu aplikacji,
 gdy są starsze niż 24 godziny, oraz razem z aplikacją.</p>
+<p><strong>Kopia zapasowa (Ustawienia → Kopia zapasowa):</strong> „Utwórz kopię” zapisuje plik ZIP ze wszystkimi dokumentami
+(poza Koszem): obrazami stron i ich oryginałami, rozpoznanym tekstem, nazwami, albumami i folderami (z logo) oraz Twoimi
+podpisami – w miejscu, które sam(a) wskażesz w oknie systemu (np. folder na telefonie, karta pamięci, dysk w chmurze).
+Plik powstaje na urządzeniu i <strong>nie jest szyfrowany</strong>; nie otrzymujemy go i nie wysyłamy go nigdzie. Jeśli zapiszesz
+go w usłudze chmurowej, obowiązują zasady tej usługi. „Przywróć z kopii” odczytuje tylko plik, który wybierzesz,
+i dodaje z niego dokumenty do obecnych (nic nie jest usuwane).</p>
 <h2>4. Subskrypcja „Bez reklam” (Google Play)</h2>
 <p>Opcjonalna subskrypcja <strong>„Bez reklam”</strong> (miesięczna lub roczna, odnawiana automatycznie do czasu anulowania
 w Google Play) wyłącza reklamy w aplikacji. Jest obsługiwana w całości przez <strong>Google Play</strong>.
@@ -95,7 +125,7 @@ W tym celu Google może przetwarzać:
 personalizacja reklam. Firmy trzecie (w tym Google) mogą odczytywać i zapisywać informacje na urządzeniu
 (identyfikatory) w tych celach. Więcej:
 <a href="https://policies.google.com/technologies/partner-sites">Jak Google wykorzystuje informacje z witryn i aplikacji, które korzystają z jego usług</a>.</p>
-<p><strong>Zgoda (EOG, Wielka Brytania, Szwajcaria):</strong> przy pierwszym uruchomieniu wyświetlamy okno zgody (Google
+<p><strong>Zgoda (EOG, Wielka Brytania, Szwajcaria):</strong> po zapisaniu pierwszego dokumentu wyświetlamy okno zgody (Google
 User Messaging Platform, zgodne z IAB TCF). Jeśli nie wyrazisz wymaganej zgody, aplikacja działa normalnie,
 ale <strong>nie wysyła żądań reklam</strong>. Przy aktywnej subskrypcji „Bez reklam” aplikacja również nie wysyła żądań reklam. Zgodę możesz w każdej chwili zmienić lub wycofać:
 <strong>Ustawienia → Ustawienia prywatności reklam</strong>. Identyfikator reklamowy możesz
@@ -117,7 +147,10 @@ standardowych klauzul umownych – szczegóły w polityce prywatności Google.</
 <h2>7. Jak długo</h2>
 <ul>
 <li>Dokumenty: do czasu ich usunięcia w aplikacji albo odinstalowania aplikacji (usunięcie aplikacji usuwa
-  wszystkie jej dane; nie ma kopii w chmurze – <strong>zrób kopię ważnych dokumentów przez „Udostępnij/Zapisz”</strong>).</li>
+  wszystkie jej dane; nie ma kopii w chmurze – <strong>zrób kopię przez Ustawienia → Kopia zapasowa albo „Udostępnij/Zapisz”</strong>).
+  Usunięty dokument trafia do Kosza i jest trwale usuwany po 30 dniach (albo wcześniej, gdy opróżnisz Kosz).</li>
+<li>Pliki kopii zapasowej i wyeksportowane pliki: tam, gdzie je zapisałeś(-aś), do czasu ich usunięcia przez Ciebie
+  (odinstalowanie aplikacji ich nie usuwa).</li>
 <li>E-maile do nas: do zakończenia sprawy, nie dłużej niż 2 lata. Odbiorcą jest dostawca poczty (Google, Gmail),
   który może przetwarzać dane poza EOG na podstawie standardowych klauzul umownych.</li>
 <li>Strona z tą polityką jest hostowana w GitHub Pages (GitHub, Inc.), który może zapisywać adres IP odwiedzających
@@ -134,13 +167,19 @@ napisz na adres z pkt 1 – odpowiemy w ciągu miesiąca. Dokumenty na urządzen
 ML Kit, Google Play, AdMob) zwróć się do Google. Masz też prawo wnieść skargę do Prezesa Urzędu Ochrony
 Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, uodo.gov.pl).</p>
 <h2>9. Uprawnienia aplikacji</h2>
-<ul>
-<li>Biometria – opcjonalna blokada aplikacji (obsługiwana przez system).</li>
-<li>Płatności Google Play (<code>com.android.vending.BILLING</code>).</li>
-<li>Internet, stan sieci, identyfikator reklamowy – na potrzeby reklam i okna zgody; przy dostępie
-  do internetu także biblioteki ML Kit mogą wysyłać dane diagnostyczne (pkt 3).</li>
-<li>Aparat: aplikacja <strong>nie</strong> prosi o dostęp do aparatu – zdjęcia wykonuje skaner Usług Google Play.</li>
-</ul>
+<p>Pełna lista uprawnień w pliku instalacyjnym (część dodają biblioteki Google):
+- Internet i stan sieci (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) – reklamy, okno zgody, subskrypcja oraz jednorazowe
+  pobranie modeli rozpoznawania tekstu; przy dostępie do internetu także biblioteki ML Kit mogą wysyłać dane
+  diagnostyczne (pkt 3).
+- Biometria (<code>USE_BIOMETRIC</code>, <code>USE_FINGERPRINT</code>) – opcjonalna blokada aplikacji (obsługiwana przez system).
+- Płatności Google Play (<code>com.android.vending.BILLING</code>) – subskrypcja „Bez reklam”.
+- Identyfikator reklamowy (<code>AD_ID</code>) oraz interfejsy reklamowe Androida (<code>ACCESS_ADSERVICES_AD_ID</code>,
+  <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>) – dodawane przez pakiet Google Mobile Ads (pkt 5).
+- Praca w tle (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>) – rozpoznawanie tekstu w tle
+  po zapisaniu dokumentu (biblioteka WorkManager) oraz usługa pierwszoplanowa z powiadomieniem o postępie na czas
+  tworzenia lub przywracania kopii zapasowej, którą uruchamiasz sam; aplikacja nic przy tym nie wysyła.
+- Aparat, zdjęcia, pamięć: aplikacja <strong>nie</strong> prosi o te uprawnienia – zdjęcia wykonuje skaner Usług Google Play,
+  a zdjęcia do importu, miejsce zapisu i plik kopii wybierasz w oknach systemu (dostęp tylko do wskazanych plików).</p>
 <h2>10. Dzieci</h2>
 <p>Aplikacja jest przeznaczona dla osób dorosłych (grupa docelowa w Google Play: 18+), nie jest skierowana
 do dzieci i nie zbieramy świadomie ich danych.</p>
@@ -156,9 +195,10 @@ do dzieci i nie zbieramy świadomie ich danych.</p>
    zakupem) wyłącza reklamy. Odnawia się automatycznie do czasu anulowania; anulujesz ją w Google Play
    (Płatności i subskrypcje). Płatności, odstąpienie od umowy i zwroty – na zasadach Google Play oraz przepisów
    o prawach konsumenta.</li>
-<li>Wymagania: Android 7.0 lub nowszy, Usługi Google Play (skaner); interfejs po polsku.</li>
+<li>Wymagania: Android 7.0 lub nowszy, Usługi Google Play (skaner); interfejs w 37 językach.</li>
 <li>Dokumenty są przechowywane wyłącznie na urządzeniu użytkownika; użytkownik odpowiada za ich kopie zapasowe
-   (aplikacja nie tworzy kopii w chmurze; odinstalowanie usuwa dokumenty).</li>
+   (aplikacja nie tworzy kopii w chmurze, ale pozwala zapisać kopię w pliku ZIP – Ustawienia → Kopia zapasowa;
+   odinstalowanie usuwa dokumenty z urządzenia).</li>
 <li>Reklamacje dotyczące działania aplikacji: e-mail powyżej, odpowiedź w ciągu 14 dni. Konsumentowi przysługują
    uprawnienia z ustawy o prawach konsumenta dotyczące treści i usług cyfrowych.</li>
 <li>Aplikacja otrzymuje aktualizacje, w tym aktualizacje zabezpieczeń, przez Google Play przez okres, którego
