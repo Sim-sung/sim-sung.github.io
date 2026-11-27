@@ -20,7 +20,7 @@ Privacy contact: <strong>mladzin@gmail.com</strong>.</p>
 <li>We <strong>do not send</strong> your documents anywhere: there is no server, no user account and no cloud sync.
   The app does not create Google cloud backups (system backup is disabled).</li>
 <li>We (the developer) <strong>do not collect</strong> analytics or usage statistics and have no access to your documents.</li>
-<li>The app uses the internet only for ads, the consent message (section 5) and the "Ad-free" subscription in Google Play (section 4).</li>
+<li>The app uses the internet only for ads, the consent message (section 5), the "Ad-free" subscription in Google Play (section 4) and a one-time download of a text-recognition model for some alphabets (section 3).</li>
 <li>Document content never leaves the device through the app. Google components (Google Play services, ML Kit) may process
   diagnostic data under Google's terms – see section 3.</li>
 </ul>
@@ -51,7 +51,12 @@ Privacy contact: <strong>mladzin@gmail.com</strong>.</p>
 </tr>
 </tbody>
 </table>
-<p>Text recognition runs <strong>on-device</strong> (Google ML Kit model bundled with the app).</p>
+<p>Text recognition runs <strong>on the device</strong> – page images and recognized text are never sent anywhere. Latin script uses
+the Google ML Kit model bundled with the app. For Chinese, Japanese, Korean and Hindi, Google Play services download the
+ML Kit model on first use. For Cyrillic, Greek, Arabic, Hebrew, Persian, Thai and Bengali the app uses the open-source
+<strong>Tesseract</strong> engine (Apache 2.0): on the first recognition in such a language the app downloads the language model
+(about 0.4–4 MB) from GitHub (<code>tesseract-ocr/tessdata_fast</code> repository) and verifies its checksum. During the download
+GitHub (GitHub, Inc.) sees the device's IP address – see the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
 <p>The <strong>document scanner</strong> is provided by Google Play services (Google ML Kit Document Scanner) and runs on the
 device; Google Play services may download the scanner module on first use (this requires a connection on the
 Google Play services side).</p>

@@ -20,7 +20,7 @@ Kontakt w sprawach prywatności: <strong>mladzin@gmail.com</strong>.</p>
 <li><strong>Nie wysyłamy</strong> Twoich dokumentów nigdzie: nie mamy serwera, konta użytkownika ani synchronizacji z chmurą.
   Aplikacja nie tworzy kopii zapasowych w chmurze Google (kopie systemowe są wyłączone).</li>
 <li>My (deweloper) <strong>nie zbieramy</strong> statystyk ani analityki i nie mamy dostępu do Twoich dokumentów.</li>
-<li>Aplikacja korzysta z internetu wyłącznie na potrzeby reklam, okna zgody (pkt 5) i subskrypcji „Bez reklam” w Google Play (pkt 4).</li>
+<li>Aplikacja korzysta z internetu wyłącznie na potrzeby reklam, okna zgody (pkt 5), subskrypcji „Bez reklam” w Google Play (pkt 4) oraz jednorazowego pobrania modelu rozpoznawania tekstu dla niektórych alfabetów (pkt 3).</li>
 <li>Treść dokumentów nigdy nie opuszcza urządzenia przez aplikację. Komponenty Google (Usługi Google Play,
   ML Kit) mogą przetwarzać dane diagnostyczne na zasadach Google – patrz pkt 3.</li>
 </ul>
@@ -51,7 +51,13 @@ Kontakt w sprawach prywatności: <strong>mladzin@gmail.com</strong>.</p>
 </tr>
 </tbody>
 </table>
-<p>Rozpoznawanie tekstu odbywa się <strong>lokalnie</strong> (model Google ML Kit wbudowany w aplikację).</p>
+<p>Rozpoznawanie tekstu odbywa się <strong>lokalnie, na telefonie</strong> – obraz strony ani rozpoznany tekst nigdzie nie są wysyłane.
+Dla alfabetu łacińskiego używany jest model Google ML Kit wbudowany w aplikację. Dla języka chińskiego, japońskiego,
+koreańskiego i hindi model ML Kit pobierają przy pierwszym użyciu Usługi Google Play. Dla cyrylicy, greki, alfabetu
+arabskiego, hebrajskiego, perskiego, tajskiego i bengalskiego używany jest otwarty silnik <strong>Tesseract</strong> (Apache 2.0):
+przy pierwszym rozpoznawaniu w takim języku aplikacja pobiera model języka (ok. 0,4–4 MB) z serwisu GitHub
+(repozytorium <code>tesseract-ocr/tessdata_fast</code>) i sprawdza jego sumę kontrolną. Podczas pobierania GitHub (GitHub, Inc.)
+widzi adres IP urządzenia – na zasadach <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">oświadczenia o prywatności GitHub</a>.</p>
 <p><strong>Skaner dokumentów</strong> jest dostarczany przez Usługi Google Play (Google ML Kit Document Scanner) i działa
 na urządzeniu – obraz z aparatu jest przetwarzany lokalnie i zwracany do aplikacji. Usługi Google Play mogą
 przy pierwszym użyciu pobrać moduł skanera (wymaga to wtedy połączenia z internetem po stronie Usług Google Play).</p>
