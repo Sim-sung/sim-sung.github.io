@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="pl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ScanApp – skaner dokumentów na Androida: PDF, OCR, bez znaku wodnego</title>
+<meta name="description" content="Darmowy skaner dokumentów na Androida. Skanuj do PDF bez znaku wodnego, OCR na telefonie, wyszukiwanie w treści skanów, limit rozmiaru PDF (np. 2 MB), podpis i zamazywanie. Bez konta i bez chmury.">
+<link rel="canonical" href="https://sim-sung.github.io/scanapp/pl/">
+<link rel="alternate" hreflang="en" href="https://sim-sung.github.io/scanapp/">
+<link rel="alternate" hreflang="pl" href="https://sim-sung.github.io/scanapp/pl/">
+<link rel="alternate" hreflang="de" href="https://sim-sung.github.io/scanapp/de/">
+<link rel="alternate" hreflang="es" href="https://sim-sung.github.io/scanapp/es/">
+<link rel="alternate" hreflang="fr" href="https://sim-sung.github.io/scanapp/fr/">
+<link rel="alternate" hreflang="pt" href="https://sim-sung.github.io/scanapp/pt/">
+<link rel="alternate" hreflang="hi" href="https://sim-sung.github.io/scanapp/hi/">
+<link rel="alternate" hreflang="x-default" href="https://sim-sung.github.io/scanapp/">
+<meta name="theme-color" content="#4d33a3">
+<meta name="author" content="Michał Ladziński">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="/scanapp/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/scanapp/img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/scanapp/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ScanApp">
+<meta property="og:title" content="ScanApp – skaner dokumentów na Androida: PDF, OCR, bez znaku wodnego">
+<meta property="og:description" content="Skanuj do PDF bez znaku wodnego. Szukaj w treści skanów, podpisuj i zamazuj.">
+<meta property="og:url" content="https://sim-sung.github.io/scanapp/pl/">
+<meta property="og:image" content="https://sim-sung.github.io/scanapp/img/feature-graphic-pl.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="ScanApp – Scan. Save. Send.">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ScanApp – skaner dokumentów na Androida: PDF, OCR, bez znaku wodnego">
+<meta name="twitter:description" content="Skanuj do PDF bez znaku wodnego. Szukaj w treści skanów, podpisuj i zamazuj.">
+<meta name="twitter:image" content="https://sim-sung.github.io/scanapp/img/feature-graphic-pl.jpg">
+<meta name="twitter:image:alt" content="ScanApp – Scan. Save. Send.">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
+<style>:root{--bg:#fdf7ff;--fg:#1d1a24;--muted:#57506a;--brand:#5b3fb8;--ink:#4a2ba6;--soft:#ece4ff;--card:#fff;--line:#ddd3f0;--peach:#fcd9c4;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#131119;--fg:#ece6f6;--muted:#b6acc8;--brand:#cdbdff;--ink:#cdbdff;--soft:#251f36;--card:#1c1826;--line:#342c47}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto}a{color:var(--ink)}
+a:focus-visible,summary:focus-visible{outline:3px solid #ff9f6b;outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:9}.skip:focus{left:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:ui-monospace,"Cascadia Mono",Consolas,"Liberation Mono",monospace;letter-spacing:.02em}
+.cat{image-rendering:pixelated;image-rendering:crisp-edges}
+header.top{background:#4d33a3;color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:1.1rem}
+.brand img{border-radius:9px}
+nav.sections{display:flex;gap:2px;margin-left:auto;overflow-x:auto}
+nav.sections a,header .langs a{color:#efe8ff;text-decoration:none;padding:5px 9px;border-radius:8px;font-size:.9rem;white-space:nowrap}
+nav.sections a:hover,header .langs a:hover{background:rgba(255,255,255,.14)}
+.langs{display:flex;flex-wrap:wrap;gap:2px;font-size:.85rem}
+header .langs a[aria-current]{background:#fff;color:#4d33a3;font-weight:700}
+.hero{background:#5b3fb8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='%23fff' fill-opacity='.07'%3E%3Crect x='8' y='8' width='14' height='14'/%3E%3Crect x='56' y='40' width='14' height='14'/%3E%3Crect x='24' y='72' width='14' height='14'/%3E%3C/g%3E%3C/svg%3E");color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:end;padding-top:48px}
+.hero-text{padding-bottom:40px}
+.eyebrow{display:inline-block;background:var(--peach);color:#3a2050;padding:3px 10px;font-size:.8rem;font-weight:700;box-shadow:3px 3px 0 #2b1d63}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.12;margin:.5em 0 .45em;letter-spacing:-.02em;font-weight:800}
+.hero .lead{font-size:1.15rem;color:#f3eeff;max-width:36em;margin:0 0 1.4em}
+.cta{display:inline-flex;align-items:center;gap:12px;background:#111;color:#fff;text-decoration:none;padding:10px 22px 10px 16px;border-radius:12px;border:2px solid #fff;font-weight:700;font-size:1.08rem;box-shadow:5px 5px 0 #2b1d63;transition:transform .12s,box-shadow .12s}
+.cta:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #2b1d63}.cta:active{transform:none;box-shadow:2px 2px 0 #2b1d63}
+.cta small{display:block;font-weight:500;font-size:.72rem;opacity:.85;line-height:1.2}
+.note{color:#e6deff;font-size:.92rem;margin:.9em 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:1.5em 0 0}
+.chips li{border:2px solid rgba(255,255,255,.55);padding:3px 12px;border-radius:999px;font-size:.88rem;font-weight:600}
+.shot-hero{position:relative;justify-self:center;width:min(340px,78vw);padding-left:40px}
+.shot-hero .phone{display:block;width:100%}
+.shot-hero .cat{position:absolute;width:120px;left:-40px;bottom:40px;filter:drop-shadow(3px 3px 0 #2b1d63)}
+.intro{margin:56px 0 0;font-size:1.18rem;max-width:46em}
+main section{padding:64px 0 0}
+h2{font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.2;letter-spacing:-.01em;margin:0 0 .8em;font-weight:800}
+h2 .cat{width:60px;vertical-align:middle;margin-right:10px}
+h3{line-height:1.3}
+.features{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;list-style:none;padding:0;margin:0}
+.features li{background:var(--card);border:2px solid var(--line);border-radius:4px;padding:20px;box-shadow:5px 5px 0 var(--soft)}
+.features li:last-child{background:var(--soft)}
+.features svg{color:var(--brand)}
+.features h3{margin:.4em 0 .3em;font-size:1.15rem}.features p{margin:0;color:var(--muted)}
+.gallery{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 18px;margin:0;list-style:none}
+.gallery li{flex:0 0 220px;scroll-snap-align:start}.gallery figure{margin:0}
+.gallery img{display:block;width:220px;border-radius:14px;background:#5b3fb8}
+.gallery figcaption{font-size:.88rem;margin-top:8px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.cols h3{font-size:.82rem;letter-spacing:.08em;color:var(--ink);margin:0 0 .6em;text-transform:uppercase}
+.cols ul{margin:0;padding-left:1.1em}.cols li{margin:.35em 0}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:4px;padding:24px 28px;box-shadow:6px 6px 0 var(--soft)}
+.privacy{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:start}
+.privacy ul{padding-left:1.1em;margin:0}.privacy li{margin:.5em 0}.privacy h3{margin:0 0 .4em}.privacy h3+p{margin-top:0}
+.privacy div>h3:not(:first-child){margin-top:1.2em}
+.small{color:var(--muted);font-size:.93rem}
+.tbl{overflow-x:auto;border:2px solid var(--line);border-radius:4px}
+table{border-collapse:collapse;width:100%;min-width:520px;background:var(--card)}
+th,td{padding:12px 14px;text-align:start;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{background:#5b3fb8;color:#fff}
+tbody th{font-weight:650;width:36%}tbody tr:last-child>*{border-bottom:0}
+details{background:var(--card);border:2px solid var(--line);border-radius:4px;margin:0 0 10px}
+summary{cursor:pointer;padding:14px 18px;font-weight:700;list-style:none;display:flex;gap:12px;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:ui-monospace,monospace;font-size:1.3rem;line-height:1.2;color:var(--brand)}
+details[open] summary::after{content:"–"}details p{margin:0;padding:0 18px 16px;color:var(--muted)}
+.final{margin-top:80px;background:#5b3fb8;color:#fff;text-align:center;padding:56px 20px 64px}
+.final h2{color:#fff}.final p{color:#f3eeff;margin:0 0 1.6em}.final .cat{width:96px;display:block;margin:0 auto 12px}
+footer{padding:36px 0 48px;color:var(--muted);font-size:.92rem}
+footer .row{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:14px}
+footer .langs a{padding:3px 8px;border-radius:6px;text-decoration:none}
+footer .langs a[aria-current]{background:var(--soft);font-weight:700}
+@media (max-width:860px){
+.hero .wrap{grid-template-columns:1fr;padding-top:28px;gap:8px}.hero-text{padding-bottom:8px}
+.shot-hero{width:min(280px,76vw)}.shot-hero .cat{width:84px;left:-24px}
+.privacy{grid-template-columns:1fr}
+nav.sections{order:3;width:100%;margin-left:0}header.top .langs{margin-left:auto}}
+@media (max-width:480px){header.top .langs{margin-left:0;width:100%}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "SoftwareApplication",
+    "MobileApplication"
+   ],
+   "@id": "https://sim-sung.github.io/scanapp/#app",
+   "name": "ScanApp",
+   "alternateName": "ScanApp – Document Scanner",
+   "description": "Skanuj do PDF bez znaku wodnego. Szukaj w treści skanów, podpisuj i zamazuj. ScanApp zamienia telefon w skaner dokumentów: paragonów, faktur, umów, wyników badań i pism urzędowych – a wszystko zostaje na Twoim telefonie.",
+   "url": "https://sim-sung.github.io/scanapp/pl/",
+   "operatingSystem": "Android 7.0+",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "Document scanner",
+   "softwareVersion": "1.5.1",
+   "downloadUrl": "https://play.google.com/store/apps/details?id=com.ladzinski.scanapp",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.ladzinski.scanapp",
+   "sameAs": [
+    "https://play.google.com/store/apps/details?id=com.ladzinski.scanapp"
+   ],
+   "image": "https://sim-sung.github.io/scanapp/img/icon-512.png",
+   "screenshot": [
+    "https://sim-sung.github.io/scanapp/img/pl/phone-01.webp",
+    "https://sim-sung.github.io/scanapp/img/pl/phone-02.webp",
+    "https://sim-sung.github.io/scanapp/img/pl/phone-03.webp",
+    "https://sim-sung.github.io/scanapp/img/pl/phone-04.webp",
+    "https://sim-sung.github.io/scanapp/img/pl/phone-05.webp",
+    "https://sim-sung.github.io/scanapp/img/pl/phone-06.webp",
+    "https://sim-sung.github.io/scanapp/img/pl/phone-07.webp",
+    "https://sim-sung.github.io/scanapp/img/pl/phone-08.webp"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@id": "https://sim-sung.github.io/#developer"
+   },
+   "publisher": {
+    "@id": "https://sim-sung.github.io/#developer"
+   },
+   "inLanguage": [
+    "en",
+    "ar",
+    "bg",
+    "bn",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "fa",
+    "fi",
+    "fil",
+    "fr",
+    "hi",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "he",
+    "ja",
+    "ko",
+    "ms",
+    "nb",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "ru",
+    "sk",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "uk",
+    "vi",
+    "zh-CN",
+    "zh-TW"
+   ],
+   "isAccessibleForFree": true,
+   "featureList": [
+    "Skanuj – Aparat sam znajdzie krawędzie i wyprostuje każdą stronę. Wiele stron naraz albo zdjęcia z galerii.",
+    "Odczytuj tekst – Każda strona przechodzi rozpoznawanie tekstu (OCR) na telefonie, bez internetu, w wielu językach i alfabetach.",
+    "Znajdź wszystko – Szukaj po słowach w treści skanów: numerze faktury, kwocie, nazwisku czy dacie.",
+    "Panuj nad rozmiarem pliku – Suwak „rozmiar ↔ jakość” pokazuje rzeczywisty rozmiar, a limit (np. 2 MB do formularza w urzędzie) sprawia, że ScanApp sam dobierze najlepszą jakość, która się mieści.",
+    "Podpisuj – Własny podpis rysowany palcem, tekst i data.",
+    "Zamazuj – Zakryj numery kont albo dane osobowe. Zamazana treść jest trwale usuwana z eksportowanych plików PDF i JPG.",
+    "Bez znaku wodnego – Czyste pliki PDF, bez logo i dopisków „zeskanowano w…”. Wszystkie funkcje działają bez ograniczeń."
+   ],
+   "memoryRequirements": "1.7 GB RAM",
+   "softwareRequirements": "Android 7.0 or later, Google Play services"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://sim-sung.github.io/scanapp/pl/#page",
+   "url": "https://sim-sung.github.io/scanapp/pl/",
+   "name": "ScanApp – skaner dokumentów na Androida: PDF, OCR, bez znaku wodnego",
+   "description": "Darmowy skaner dokumentów na Androida. Skanuj do PDF bez znaku wodnego, OCR na telefonie, wyszukiwanie w treści skanów, limit rozmiaru PDF (np. 2 MB), podpis i zamazywanie. Bez konta i bez chmury.",
+   "inLanguage": "pl",
+   "about": {
+    "@id": "https://sim-sung.github.io/scanapp/#app"
+   },
+   "dateModified": "2026-12-19",
+   "primaryImageOfPage": "https://sim-sung.github.io/scanapp/img/feature-graphic-pl.jpg"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://sim-sung.github.io/scanapp/pl/#faq",
+   "inLanguage": "pl",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Czy ScanApp jest darmowy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tak. Wszystkie funkcje są darmowe i działają bez ograniczeń. Aplikacja pokazuje jeden mały baner na dole listy dokumentów – bez reklam pełnoekranowych. Baner wyłączysz opcjonalną subskrypcją „Bez reklam” (miesięczną lub roczną, przez Google Play)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czy ScanApp dodaje znak wodny do PDF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nie. Eksportowane pliki PDF i JPG nie mają logo ani dopisku „zeskanowano w…” – także w darmowej wersji."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czy ScanApp działa bez internetu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tak, po pierwszym użyciu. Skanowanie, rozpoznawanie tekstu, wyszukiwanie, edycja i eksport działają na telefonie bez internetu. Przy pierwszym użyciu moduł skanera z Usług Google Play i – dla niektórych alfabetów – model tekstu pobierają się jednorazowo. Poza tym internet służy tylko do banera reklamowego, okna zgody i subskrypcji."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Jakie języki rozpoznaje OCR? Czy czyta polskie znaki, hindi albo arabski?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tak. Rozpoznawanie tekstu czyta wszystkie języki zapisywane alfabetem łacińskim (w tym polski z ogonkami), dewanagari (hindi, marathi, nepalski), chiński, japoński i koreański, a także bengalski, tamilski, telugu, kannada, malajalam, gudżarati, pendżabski, orija, urdu, tajski, arabski, perski, hebrajski, grecki, gruziński, ormiański i cyrylicę (rosyjski, ukraiński, białoruski, bułgarski, macedoński, serbski). Pismo wybierzesz w Ustawieniach → „Język tekstu w dokumentach” albo zostawisz tryb automatyczny, który kieruje się językiem aplikacji oraz językami i regionem telefonu."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czy mogę podpisać PDF w ScanApp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tak. Narysuj podpis palcem (aplikacja przechowuje do 3 podpisów), umieść go na stronie, dodaj tekst i datę, a potem udostępnij dokument jako PDF. To podpis odręczny naniesiony na obraz strony, a nie podpis elektroniczny z certyfikatem (np. kwalifikowany)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Jak zmniejszyć PDF do 2 MB albo innego limitu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Przy udostępnianiu otwórz panel jakości PDF i wybierz limit rozmiaru, np. 2 MB, 5 MB lub 10 MB. ScanApp pokaże rzeczywisty rozmiar pliku i sam dobierze najlepszą jakość, która się mieści. Możesz też samodzielnie przesuwać suwak „rozmiar ↔ jakość”."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czy zamazywanie naprawdę usuwa ukrytą treść?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tak. Zamazana treść jest trwale usuwana z eksportowanych plików PDF i JPG – to nie nakładka, którą da się zdjąć. W aplikacji zostaje oryginał strony, więc zamazanie cofniesz przez „Przywróć oryginał”."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Gdzie są przechowywane skany?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tylko w prywatnym miejscu aplikacji na Twoim telefonie. Nie ma konta, chmury ani synchronizacji. PDF powstaje dopiero przy udostępnianiu; możesz go też zapisać w Pobranych albo gdziekolwiek przez „Zapisz jako…”. Odinstalowanie aplikacji usuwa jej dokumenty – wcześniej zrób kopię zapasową."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Jak zrobić kopię zapasową albo przenieść dokumenty na nowy telefon?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "W Ustawieniach → Kopia zapasowa ScanApp zapisuje wszystkie dokumenty w jednym pliku ZIP tam, gdzie wskażesz – np. na komputerze, pendrivie albo na wybranym przez Ciebie dysku w chmurze. Na nowym telefonie przywrócisz je z tego pliku."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Jakie są wymagania?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Android 7.0 lub nowszy, Usługi Google Play i co najmniej 1,7 GB RAM. Interfejs jest dostępny w 37 językach, w jasnym i ciemnym motywie."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Jakich uprawnień używa ScanApp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Żadnych uprawnień do aparatu, zdjęć ani pamięci: zdjęcia robi skaner Usług Google Play, a pliki wybierasz w oknach systemu. Aplikacja używa internetu (baner reklamowy, okno zgody, subskrypcja, jednorazowe pobranie modeli), opcjonalnie biometrii do blokady oraz płatności Google Play i identyfikatora reklamowego (reklamy)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czym ScanApp różni się od CamScannera, Adobe Scan czy Microsoft Lens?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nie opisujemy tu planów innych aplikacji – oto fakty o ScanApp: bez konta i logowania; dokumenty zostają na telefonie, bez synchronizacji z chmurą; OCR działa na urządzeniu; eksportowane PDF nie mają znaku wodnego; wszystkie funkcje są darmowe, bez limitów; możesz ustawić dokładny limit rozmiaru, np. 2 MB; a zamazywanie trwale usuwa treść z eksportu. Przed wyborem sprawdź aktualne warunki każdej innej aplikacji."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://sim-sung.github.io/#developer",
+   "name": "Michał Ladziński",
+   "url": "https://sim-sung.github.io/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/scanapp/pl/"><img src="/scanapp/img/icon-192.png" width="34" height="34" alt="">ScanApp</a>
+<nav class="sections" aria-label="ScanApp"><a href="#features">Funkcje</a><a href="#screenshots">Zrzuty ekranu</a><a href="#privacy">Prywatność</a><a href="#compare">Porównanie</a><a href="#faq">FAQ</a></nav>
+<nav class="langs" aria-label="Język"><a href="/scanapp/" hreflang="en" lang="en">English</a><a href="/scanapp/pl/" hreflang="pl" lang="pl" aria-current="page">Polski</a><a href="/scanapp/de/" hreflang="de" lang="de">Deutsch</a><a href="/scanapp/es/" hreflang="es" lang="es">Español</a><a href="/scanapp/fr/" hreflang="fr" lang="fr">Français</a><a href="/scanapp/pt/" hreflang="pt" lang="pt">Português</a><a href="/scanapp/hi/" hreflang="hi" lang="hi">हिन्दी</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="hero-text">
+<span class="eyebrow mono">Android · v1.5.1</span>
+<h1>ScanApp – skaner dokumentów na Androida z OCR na telefonie, bez znaku wodnego</h1>
+<p class="lead">Skanuj do PDF bez znaku wodnego. Szukaj w treści skanów, podpisuj i zamazuj.</p>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.ladzinski.scanapp&amp;hl=pl" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26"><path fill="#00d7fe" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#ffce00" d="m16.7 15.3-3.3-3.3 3.3-3.3 3.9 2.2c1 .6 1 1.6 0 2.2z"/><path fill="#ff3a44" d="M16.7 15.3 13.4 12l-9.8 9.8c.4.2.9.2 1.4-.1z"/><path fill="#00f076" d="M16.7 8.7 5 2.3c-.5-.3-1-.3-1.4-.1l9.8 9.8z"/></svg><span><small>Google Play</small>Pobierz z Google Play</span></a>
+<p class="note">Za darmo · Android 7.0+ · interfejs w 37 językach</p>
+<ul class="chips"><li>Bez znaku wodnego</li><li>OCR na telefonie</li><li>Bez konta i chmury</li><li>Za darmo, bez limitów funkcji</li></ul>
+</div>
+<div class="shot-hero">
+<img class="phone" src="/scanapp/img/pl/hero.webp" width="420" height="620" alt="Ekran wyszukiwania ScanApp, który znajduje numer 0425 w treści zeskanowanych faktur" fetchpriority="high">
+<img class="cat" src="/scanapp/img/mascot-hello.png" width="60" height="48" alt="Pikselowy kotek – maskotka ScanApp">
+</div>
+</div></div>
+<main id="main"><div class="wrap">
+<p class="intro">ScanApp zamienia telefon w skaner dokumentów: paragonów, faktur, umów, wyników badań i pism urzędowych – a wszystko zostaje na Twoim telefonie.</p>
+
+<section id="features" aria-labelledby="h-features">
+<h2 id="h-features">Co potrafi ScanApp</h2>
+<ul class="features"><li><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M3 12h18"/></svg><h3>Skanuj</h3><p>Aparat sam znajdzie krawędzie i wyprostuje każdą stronę. Wiele stron naraz albo zdjęcia z galerii.</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></svg><h3>Odczytuj tekst</h3><p>Każda strona przechodzi rozpoznawanie tekstu (OCR) na telefonie, bez internetu, w wielu językach i alfabetach.</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><h3>Znajdź wszystko</h3><p>Szukaj po słowach w treści skanów: numerze faktury, kwocie, nazwisku czy dacie.</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg><h3>Panuj nad rozmiarem pliku</h3><p>Suwak „rozmiar ↔ jakość” pokazuje rzeczywisty rozmiar, a limit (np. 2 MB do formularza w urzędzie) sprawia, że ScanApp sam dobierze najlepszą jakość, która się mieści.</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c2.5 0 3.5-9 6-9s1 8 3.5 8S15 9 17 9s1.5 6 4 6M3 21h18"/></svg><h3>Podpisuj</h3><p>Własny podpis rysowany palcem, tekst i data.</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="6" fill="currentColor"/><path d="M3 5h10M3 19h14"/></svg><h3>Zamazuj</h3><p>Zakryj numery kont albo dane osobowe. Zamazana treść jest trwale usuwana z eksportowanych plików PDF i JPG.</p></li><li><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="m4 4 16 16"/></svg><h3>Bez znaku wodnego</h3><p>Czyste pliki PDF, bez logo i dopisków „zeskanowano w…”. Wszystkie funkcje działają bez ograniczeń.</p></li></ul>
+</section>
+
+<section id="screenshots" aria-labelledby="h-shots">
+<h2 id="h-shots"><img class="cat" src="/scanapp/img/mascot-search.png" width="64" height="48" alt="">Zrzuty ekranu</h2>
+<ul class="gallery"><li><figure><img src="/scanapp/img/pl/phone-01.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Lista dokumentów ScanApp z przyciskiem Skanuj dokument, filtrami albumów i przypiętym dokumentem"><figcaption>Wszystkie papiery uporządkowane w albumach</figcaption></figure></li><li><figure><img src="/scanapp/img/pl/phone-02.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Dokument z trzema zeskanowanymi stronami i przyciskiem Udostępnij PDF"><figcaption>Udostępnij PDF jednym dotknięciem</figcaption></figure></li><li><figure><img src="/scanapp/img/pl/phone-03.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Panel jakości PDF z suwakiem rozmiar ↔ jakość i limitem 2 MB; plik 512 kB się mieści"><figcaption>Zmniejsz PDF do każdego limitu</figcaption></figure></li><li><figure><img src="/scanapp/img/pl/phone-04.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Wyszukiwanie 0425 z wynikami w nazwach dokumentów i w rozpoznanym tekście"><figcaption>Znajdź dokument po słowach w treści</figcaption></figure></li><li><figure><img src="/scanapp/img/pl/phone-05.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Edytor podpisu i adnotacji z narzędziami Podpis, Tekst, Data, Zamaż i Zakreślacz"><figcaption>Podpisuj i oznaczaj strony</figcaption></figure></li><li><figure><img src="/scanapp/img/pl/phone-06.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Siatka dokumentów w ciemnym motywie"><figcaption>Przyjazny dla oczu w dzień i w nocy</figcaption></figure></li><li><figure><img src="/scanapp/img/pl/phone-07.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Rozpoznany tekst strony 1 z przyciskami Kopiuj i Udostępnij"><figcaption>Skopiuj tekst z każdego skanu</figcaption></figure></li><li><figure><img src="/scanapp/img/pl/phone-08.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Ekran Kosza – usunięte dokumenty są przechowywane przez 30 dni"><figcaption>Usunięte przez pomyłkę? Przywróć</figcaption></figure></li></ul>
+</section>
+
+<section id="more" aria-labelledby="h-more">
+<h2 id="h-more">Wszystko inne w aplikacji</h2>
+<div class="cols"><div><h3>Skanowanie i edycja</h3><ul><li>Skaner Google ML Kit z automatycznym wykrywaniem krawędzi; „Udostępnij → ScanApp” z dowolnej aplikacji (zdjęcia, zrzuty ekranu).</li><li>Zmiana kolejności, usuwanie i dodawanie stron; obrót, kadrowanie i ponowny skan strony; filtry: skala szarości, czarno-biały, wybielony.</li><li>Oryginał zawsze zostaje – „Przywróć oryginał” cofa wszystkie zmiany.</li><li>Automatyczna nazwa z treści: „Faktura VAT nr …”, „Paragon – nazwa sklepu”, „Umowa”, „Wyniki badań”…</li></ul></div><div><h3>Porządek</h3><ul><li>Albumy z kolorami i folderami w środku; własna ikona albo logo z galerii.</li><li>Przypinanie ważnych dokumentów; sortowanie, widok listy lub siatki, łączenie kilku dokumentów w jeden.</li><li>Wyszukiwanie także bez polskich znaków („zaswiadczenie” znajdzie „Zaświadczenie”); kopiowanie i udostępnianie rozpoznanego tekstu.</li><li>Usunięte dokumenty trafiają na 30 dni do Kosza – „Cofnij” jednym dotknięciem.</li></ul></div><div><h3>Udostępnianie</h3><ul><li>PDF lub JPG (każda strona), zapis w Pobranych albo gdziekolwiek przez „Zapisz jako…”, wydruk.</li><li>Strona A4, Letter albo w proporcjach skanu (paragony, wizytówki).</li><li>PDF powstaje dopiero przy udostępnianiu – w aplikacji nie zajmuje dodatkowego miejsca.</li></ul></div><div><h3>Wygoda</h3><ul><li>Skrót „Skanuj” na ikonie aplikacji i kafelek w Szybkich ustawieniach.</li><li>Krótkie powitanie, podpowiedzi i ekran Pomocy z najczęstszymi pytaniami.</li><li>Jasny i ciemny motyw, kolory z tapety (Android 12+), interfejs w 37 językach.</li></ul></div></div>
+</section>
+
+<section id="privacy" aria-labelledby="h-privacy">
+<h2 id="h-privacy"><img class="cat" src="/scanapp/img/mascot-lock.png" width="60" height="48" alt="">Twoje dokumenty zostają na telefonie</h2>
+<div class="privacy">
+<div class="panel"><ul><li>Bez konta, bez chmury, bez synchronizacji – dokumenty nie opuszczają telefonu, dopóki sam ich nie udostępnisz.</li><li>Opcjonalna blokada aplikacji odciskiem palca, twarzą lub PIN-em telefonu; treść dokumentów ukryta w podglądzie ostatnich aplikacji (Android 13+).</li><li>Kopia zapasowa: wszystkie dokumenty w jednym pliku ZIP, zapisanym tam, gdzie chcesz, i przywracanie – np. na nowym telefonie.</li><li>Moduł skanera i – dla niektórych alfabetów – model tekstu pobierają się raz, przy pierwszym użyciu.</li></ul>
+<p class="small"><a href="/scanapp/privacy/">Polityka prywatności</a></p></div>
+<div>
+<h3>Za darmo, z jednym małym banerem</h3>
+<p>ScanApp jest darmowy, wszystkie funkcje są dostępne bez ograniczeń.</p><p>Aplikację utrzymuje jeden mały baner na dole listy dokumentów – bez reklam pełnoekranowych.</p><p>Reklamy wyłączysz subskrypcją „Bez reklam” (miesięczna lub roczna, przez Google Play).</p>
+<h3>Wymagania i uprawnienia</h3>
+<p>Wymagania: Android 7.0 lub nowszy, Usługi Google Play (skaner – przy pierwszym użyciu może pobrać moduł), co najmniej 1,7 GB RAM.</p>
+<p class="small">Uprawnienia: internet (baner reklamowy, okno zgody, subskrypcja, jednorazowe pobranie modeli), biometria (opcjonalna blokada), płatności Google Play i identyfikator reklamowy (reklamy). Bez uprawnień do aparatu, zdjęć i pamięci – zdjęcia robi skaner Usług Google Play, a pliki wybierasz w oknach systemu.</p>
+</div>
+</div>
+</section>
+
+<section id="compare" aria-labelledby="h-compare">
+<h2 id="h-compare">Na co zwrócić uwagę, wybierając skaner</h2>
+<p>Te pytania są ważne dla większości osób skanujących faktury, dowody czy wyniki badań. Odpowiedzi dotyczą wyłącznie ScanApp.</p>
+<div class="tbl"><table>
+<thead><tr><th scope="col">Pytanie</th><th scope="col">ScanApp</th></tr></thead>
+<tbody><tr><th scope="row">Znak wodny w eksportowanych PDF</th><td>Brak – czyste pliki PDF i JPG, bez logo i dopisku „zeskanowano w…”</td></tr><tr><th scope="row">Konto lub logowanie</th><td>Niepotrzebne</td></tr><tr><th scope="row">Gdzie są dokumenty</th><td>Tylko na telefonie, w prywatnym miejscu aplikacji – bez chmury i synchronizacji</td></tr><tr><th scope="row">Rozpoznawanie tekstu (OCR)</th><td>Na urządzeniu, bez internetu po jednorazowym pobraniu modelu; alfabet łaciński, dewanagari, chiński, japoński, koreański, arabski, cyrylica i inne</td></tr><tr><th scope="row">Wyszukiwanie w treści skanów</th><td>Po dowolnym słowie z rozpoznanego tekstu, także bez polskich znaków</td></tr><tr><th scope="row">Rozmiar pliku PDF</th><td>Suwak „rozmiar ↔ jakość” z rzeczywistym rozmiarem albo limit, np. 2 MB</td></tr><tr><th scope="row">Zamazywanie</th><td>Zamazana treść jest trwale usuwana z eksportowanych plików PDF i JPG</td></tr><tr><th scope="row">Podpis</th><td>Rysowany palcem, do tego tekst i data</td></tr><tr><th scope="row">Ograniczenia funkcji</th><td>Brak – wszystkie funkcje są darmowe</td></tr><tr><th scope="row">Reklamy</th><td>Jeden mały baner na dole listy dokumentów, bez reklam pełnoekranowych; opcjonalna subskrypcja „Bez reklam”</td></tr><tr><th scope="row">Uprawnienia</th><td>Bez uprawnień do aparatu, zdjęć i pamięci</td></tr></tbody>
+</table></div>
+</section>
+
+<section id="faq" aria-labelledby="h-faq">
+<h2 id="h-faq"><img class="cat" src="/scanapp/img/mascot-help.png" width="60" height="48" alt="">Najczęstsze pytania</h2>
+<details><summary>Czy ScanApp jest darmowy?</summary><p>Tak. Wszystkie funkcje są darmowe i działają bez ograniczeń. Aplikacja pokazuje jeden mały baner na dole listy dokumentów – bez reklam pełnoekranowych. Baner wyłączysz opcjonalną subskrypcją „Bez reklam” (miesięczną lub roczną, przez Google Play).</p></details><details><summary>Czy ScanApp dodaje znak wodny do PDF?</summary><p>Nie. Eksportowane pliki PDF i JPG nie mają logo ani dopisku „zeskanowano w…” – także w darmowej wersji.</p></details><details><summary>Czy ScanApp działa bez internetu?</summary><p>Tak, po pierwszym użyciu. Skanowanie, rozpoznawanie tekstu, wyszukiwanie, edycja i eksport działają na telefonie bez internetu. Przy pierwszym użyciu moduł skanera z Usług Google Play i – dla niektórych alfabetów – model tekstu pobierają się jednorazowo. Poza tym internet służy tylko do banera reklamowego, okna zgody i subskrypcji.</p></details><details><summary>Jakie języki rozpoznaje OCR? Czy czyta polskie znaki, hindi albo arabski?</summary><p>Tak. Rozpoznawanie tekstu czyta wszystkie języki zapisywane alfabetem łacińskim (w tym polski z ogonkami), dewanagari (hindi, marathi, nepalski), chiński, japoński i koreański, a także bengalski, tamilski, telugu, kannada, malajalam, gudżarati, pendżabski, orija, urdu, tajski, arabski, perski, hebrajski, grecki, gruziński, ormiański i cyrylicę (rosyjski, ukraiński, białoruski, bułgarski, macedoński, serbski). Pismo wybierzesz w Ustawieniach → „Język tekstu w dokumentach” albo zostawisz tryb automatyczny, który kieruje się językiem aplikacji oraz językami i regionem telefonu.</p></details><details><summary>Czy mogę podpisać PDF w ScanApp?</summary><p>Tak. Narysuj podpis palcem (aplikacja przechowuje do 3 podpisów), umieść go na stronie, dodaj tekst i datę, a potem udostępnij dokument jako PDF. To podpis odręczny naniesiony na obraz strony, a nie podpis elektroniczny z certyfikatem (np. kwalifikowany).</p></details><details><summary>Jak zmniejszyć PDF do 2 MB albo innego limitu?</summary><p>Przy udostępnianiu otwórz panel jakości PDF i wybierz limit rozmiaru, np. 2 MB, 5 MB lub 10 MB. ScanApp pokaże rzeczywisty rozmiar pliku i sam dobierze najlepszą jakość, która się mieści. Możesz też samodzielnie przesuwać suwak „rozmiar ↔ jakość”.</p></details><details><summary>Czy zamazywanie naprawdę usuwa ukrytą treść?</summary><p>Tak. Zamazana treść jest trwale usuwana z eksportowanych plików PDF i JPG – to nie nakładka, którą da się zdjąć. W aplikacji zostaje oryginał strony, więc zamazanie cofniesz przez „Przywróć oryginał”.</p></details><details><summary>Gdzie są przechowywane skany?</summary><p>Tylko w prywatnym miejscu aplikacji na Twoim telefonie. Nie ma konta, chmury ani synchronizacji. PDF powstaje dopiero przy udostępnianiu; możesz go też zapisać w Pobranych albo gdziekolwiek przez „Zapisz jako…”. Odinstalowanie aplikacji usuwa jej dokumenty – wcześniej zrób kopię zapasową.</p></details><details><summary>Jak zrobić kopię zapasową albo przenieść dokumenty na nowy telefon?</summary><p>W Ustawieniach → Kopia zapasowa ScanApp zapisuje wszystkie dokumenty w jednym pliku ZIP tam, gdzie wskażesz – np. na komputerze, pendrivie albo na wybranym przez Ciebie dysku w chmurze. Na nowym telefonie przywrócisz je z tego pliku.</p></details><details><summary>Jakie są wymagania?</summary><p>Android 7.0 lub nowszy, Usługi Google Play i co najmniej 1,7 GB RAM. Interfejs jest dostępny w 37 językach, w jasnym i ciemnym motywie.</p></details><details><summary>Jakich uprawnień używa ScanApp?</summary><p>Żadnych uprawnień do aparatu, zdjęć ani pamięci: zdjęcia robi skaner Usług Google Play, a pliki wybierasz w oknach systemu. Aplikacja używa internetu (baner reklamowy, okno zgody, subskrypcja, jednorazowe pobranie modeli), opcjonalnie biometrii do blokady oraz płatności Google Play i identyfikatora reklamowego (reklamy).</p></details><details><summary>Czym ScanApp różni się od CamScannera, Adobe Scan czy Microsoft Lens?</summary><p>Nie opisujemy tu planów innych aplikacji – oto fakty o ScanApp: bez konta i logowania; dokumenty zostają na telefonie, bez synchronizacji z chmurą; OCR działa na urządzeniu; eksportowane PDF nie mają znaku wodnego; wszystkie funkcje są darmowe, bez limitów; możesz ustawić dokładny limit rozmiaru, np. 2 MB; a zamazywanie trwale usuwa treść z eksportu. Przed wyborem sprawdź aktualne warunki każdej innej aplikacji.</p></details>
+</section>
+</div>
+
+<section class="final" aria-labelledby="h-final">
+<img class="cat" src="/scanapp/img/mascot-scan.png" width="60" height="48" alt="">
+<h2 id="h-final">Zeskanuj, nazwij i odłóż dokument w kilka sekund</h2>
+<p>Skanuj do PDF bez znaku wodnego. Szukaj w treści skanów, podpisuj i zamazuj.</p>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.ladzinski.scanapp&amp;hl=pl" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26"><path fill="#00d7fe" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#ffce00" d="m16.7 15.3-3.3-3.3 3.3-3.3 3.9 2.2c1 .6 1 1.6 0 2.2z"/><path fill="#ff3a44" d="M16.7 15.3 13.4 12l-9.8 9.8c.4.2.9.2 1.4-.1z"/><path fill="#00f076" d="M16.7 8.7 5 2.3c-.5-.3-1-.3-1.4-.1l9.8 9.8z"/></svg><span><small>Google Play</small>Pobierz z Google Play</span></a>
+</section>
+</main>
+
+<footer><div class="wrap">
+<div class="row">
+<a href="/scanapp/privacy/">Polityka prywatności</a>
+<a href="/scanapp/terms/">Regulamin</a>
+<a href="/scanapp/privacy/">Kontakt</a>
+<a href="/">Twórca: Michał Ladziński</a>
+<a href="https://play.google.com/store/apps/details?id=com.ladzinski.scanapp&amp;hl=pl" rel="noopener">Google Play</a>
+</div>
+<nav class="langs" aria-label="Język"><a href="/scanapp/" hreflang="en" lang="en">English</a><a href="/scanapp/pl/" hreflang="pl" lang="pl" aria-current="page">Polski</a><a href="/scanapp/de/" hreflang="de" lang="de">Deutsch</a><a href="/scanapp/es/" hreflang="es" lang="es">Español</a><a href="/scanapp/fr/" hreflang="fr" lang="fr">Français</a><a href="/scanapp/pt/" hreflang="pt" lang="pt">Português</a><a href="/scanapp/hi/" hreflang="hi" lang="hi">हिन्दी</a></nav>
+<p>ScanApp · Wersja 1.5.1 · com.ladzinski.scanapp</p>
+<p>Google Play i logo Google Play są znakami towarowymi Google LLC.</p>
+</div></footer>
+</body>
+</html>

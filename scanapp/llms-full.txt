@@ -1,0 +1,127 @@
+# ScanApp – document scanner for Android with on-device OCR, no watermark
+
+> Scan to PDF with no watermark. Search text in your scans, sign and redact.
+
+- Google Play: https://play.google.com/store/apps/details?id=com.ladzinski.scanapp
+- Website: https://sim-sung.github.io/scanapp/ (also in Polish, German, Spanish, French, Portuguese and Hindi)
+- Developer: Michał Ladziński
+- Version: 1.5.1 · Android 7.0+ · free (one small banner ad; optional "Ad-free" subscription)
+
+ScanApp turns your phone into a document scanner for receipts, invoices, contracts, medical results and official letters – and everything stays on your phone.
+
+## What ScanApp does
+
+- Scan – the camera finds the edges and straightens every page. Many pages at once, or import photos from your gallery.
+- Read the text – every page goes through text recognition (OCR) right on your phone, offline, in many languages and scripts.
+- Find anything – search by the words inside your scans: an invoice number, an amount, a name or a date.
+- Control the file size – a size ↔ quality slider shows the real file size, or set a limit like 2 MB for an online form and ScanApp picks the best quality that fits.
+- Sign – draw your signature with a finger, add text and the date.
+- Redact – black out account numbers or personal data. Redacted content is permanently removed from the exported PDF and JPG.
+- No watermark – clean PDFs with no logo or "scanned with" stamp. Every feature works without limits.
+
+## Private
+
+- No account, no cloud, no sync – documents never leave your phone until you share them.
+- Optional app lock with your fingerprint, face or phone PIN; document content is hidden in the recent apps preview (Android 13+).
+- Backup: all documents in one ZIP file saved where you choose, and restore them later, e.g. on a new phone.
+- The scanner module and, for some alphabets, the text model are downloaded once on first use.
+
+## Scanning and editing
+
+- Google ML Kit scanner with automatic edge detection; "Share → ScanApp" from any app (photos, screenshots).
+- Reorder, delete and add pages; rotate, crop or rescan a page; filters: grayscale, black & white, whitened paper.
+- The original is always kept – "Restore original" undoes every edit.
+- Automatic name from the page, e.g. invoice number or store name, or from the scan date.
+
+## Organize
+
+- Colored albums with folders inside; your own icon or a logo from your gallery.
+- Pin important documents; sorting, list or grid view; merge several documents into one.
+- Search ignores accents; copy or share the recognized text of a page or of the whole document.
+- Deleted documents stay in the Trash for 30 days – undo with one tap.
+
+## Share
+
+- PDF or JPG (every page), save to Downloads or anywhere with "Save as…", or print.
+- Page size A4, Letter or matching the scan (receipts, business cards).
+- The PDF is created only when you share it – it takes no extra space in the app.
+
+## Convenience
+
+- "Scan" shortcut on the app icon and a Quick Settings tile.
+- A short welcome tour, tips and a Help screen with common questions.
+- Light and dark theme, wallpaper colors (Android 12+), interface in 37 languages.
+
+ScanApp is free, and all features are available without limits. The app is supported by a single small banner at the bottom of the document list – no full-screen ads. You can remove ads with the "Ad-free" subscription (monthly or yearly, via Google Play).
+
+Requirements: Android 7.0 or later, Google Play services (the scanner may download a module on first use), at least 1.7 GB RAM.
+
+Permissions: internet (ad banner, consent message, subscription, one-time model downloads), biometrics (optional app lock), Google Play billing and the advertising ID (ads). No camera, photo or storage permission – photos are taken by the Google Play services scanner and files are picked in system windows.
+
+Privacy policy: https://sim-sung.github.io/scanapp/privacy/en/
+
+## What to check when choosing a scanner app
+
+| Question | ScanApp |
+|---|---|
+| Watermark on exported PDFs | None – clean PDFs and JPGs with no logo or “scanned with” stamp |
+| Account or sign-in | Not needed |
+| Where documents are stored | Only on your phone, in the app's private storage – no cloud, no sync |
+| Text recognition (OCR) | On the device, offline after a one-time model download; Latin, Devanagari, Chinese, Japanese, Korean, Arabic, Cyrillic and more |
+| Search inside scans | By any word in the recognized text; ignores accents |
+| PDF file size | Size ↔ quality slider showing the real file size, or a limit such as 2 MB |
+| Redaction | Redacted content is permanently removed from the exported PDF and JPG |
+| Signature | Drawn with your finger, plus text and the date |
+| Feature limits | None – every feature is free |
+| Ads | One small banner at the bottom of the document list, no full-screen ads; optional “Ad-free” subscription |
+| Permissions | No camera, photo or storage permission |
+
+## Frequently asked questions
+
+### Is ScanApp free?
+
+Yes. All features are free and work without limits. The app shows one small banner at the bottom of the document list – no full-screen ads. If you prefer no ads at all, the optional “Ad-free” subscription (monthly or yearly, via Google Play) removes the banner.
+
+### Does ScanApp add a watermark to PDFs?
+
+No. Exported PDFs and JPGs have no logo and no “scanned with” stamp – in the free version too.
+
+### Does ScanApp work offline?
+
+Yes, after the first use. Scanning, text recognition, search, editing and export run on your phone without internet. On first use the Google Play services scanner module and, for some alphabets, the text model are downloaded once. Otherwise internet is used only for the ad banner, the consent message and the subscription.
+
+### Which languages can the OCR read? Does it work for Polish, Hindi or Arabic?
+
+Yes. Text recognition reads all Latin-alphabet languages (including Polish with its diacritics), Devanagari (Hindi, Marathi, Nepali), Chinese, Japanese and Korean, plus Bengali, Tamil, Telugu, Kannada, Malayalam, Gujarati, Punjabi, Odia, Urdu, Thai, Arabic, Persian, Hebrew, Greek, Georgian, Armenian and Cyrillic (Russian, Ukrainian, Belarusian, Bulgarian, Macedonian, Serbian). Choose the script in Settings → “Text language in documents”, or keep the automatic mode, which follows the app language and your phone's languages and region.
+
+### Can I sign a PDF with ScanApp?
+
+Yes. Draw your signature with a finger (the app keeps up to 3 signatures), place it on a page, add text and the date, then share the document as a PDF. It is a drawn signature placed on the page image, not a certificate-based digital signature.
+
+### How do I reduce a PDF to 2 MB or another size limit?
+
+When you share, open the PDF quality panel and pick a size limit such as 2 MB, 5 MB or 10 MB. ScanApp shows the real file size and picks the best quality that fits. You can also move the size ↔ quality slider yourself.
+
+### Does redaction really remove the hidden content?
+
+Yes. Redacted content is permanently removed from the exported PDF and JPG – it is not an overlay that can be lifted off. Inside the app the original page is kept, so you can still undo it with “Restore original”.
+
+### Where are my scans stored?
+
+Only in the app's private storage on your phone. There is no account, no cloud and no sync. A PDF is created only when you share it; you can also save it to Downloads or anywhere with “Save as…”. Uninstalling the app deletes its documents, so make a backup first.
+
+### How do I back up my documents or move them to a new phone?
+
+In Settings → Backup, ScanApp saves all documents in one ZIP file wherever you choose – for example your computer, a USB drive or a cloud drive you pick. On the new phone, restore them from that file.
+
+### What are the requirements?
+
+Android 7.0 or later, Google Play services and at least 1.7 GB of RAM. The interface is available in 37 languages, with light and dark theme.
+
+### Which permissions does ScanApp use?
+
+No camera, photo or storage permission: photos are taken by the Google Play services scanner and files are picked in system windows. The app uses internet (ad banner, consent message, subscription, one-time model downloads), optional biometrics for the app lock, and Google Play billing and the advertising ID (ads).
+
+### How is ScanApp different from CamScanner, Adobe Scan or Microsoft Lens?
+
+We don't describe other apps' plans here – these are ScanApp's facts: no account or sign-in; documents stay on your phone with no cloud sync; OCR runs on the device; exported PDFs have no watermark; every feature is free without limits; you can set an exact size limit such as 2 MB; and redaction permanently removes content from exports. Check the current terms of any other app before you choose.

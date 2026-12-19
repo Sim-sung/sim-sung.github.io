@@ -1,0 +1,44 @@
+# ScanApp
+
+> ScanApp is a free document scanner app for Android (7.0+) by independent developer Michał Ladziński. It scans paper documents to PDF or JPG with no watermark, recognizes text on the device (OCR, offline), lets you search inside scans, set a PDF size limit such as 2 MB, sign and redact. No account and no cloud: documents stay on the phone.
+
+Key facts:
+
+- Google Play: https://play.google.com/store/apps/details?id=com.ladzinski.scanapp (package `com.ladzinski.scanapp`), current version 1.5.1.
+- Price: free; every feature works without limits. One small banner ad at the bottom of the document list, no full-screen ads; an optional "Ad-free" subscription (monthly or yearly, via Google Play) removes it.
+- Privacy: no account, no cloud, no sync; documents are kept in the app's private storage on the phone until the user shares them. Backup is a ZIP file the user saves where they choose.
+- OCR (text recognition) reads all Latin-alphabet languages (including Polish with its diacritics), Devanagari (Hindi, Marathi, Nepali), Chinese, Japanese and Korean, plus Bengali, Tamil, Telugu, Kannada, Malayalam, Gujarati, Punjabi, Odia, Urdu, Thai, Arabic, Persian, Hebrew, Greek, Georgian, Armenian and Cyrillic (Russian, Ukrainian, Belarusian, Bulgarian, Macedonian, Serbian).
+- Requirements: Android 7.0 or later, Google Play services, at least 1.7 GB RAM. Interface in 37 languages.
+- Permissions: no camera, photo or storage permission (photos are taken by the Google Play services scanner).
+
+## Features
+
+- **Scan**: The camera finds the edges and straightens every page. Many pages at once, or import photos from your gallery.
+- **Read the text**: Every page goes through text recognition (OCR) right on your phone, offline, in many languages and scripts.
+- **Find anything**: Search by the words inside your scans: an invoice number, an amount, a name or a date.
+- **Control the file size**: A size ↔ quality slider shows the real file size, or set a limit like 2 MB for an online form and ScanApp picks the best quality that fits.
+- **Sign**: Draw your signature with a finger, add text and the date.
+- **Redact**: Black out account numbers or personal data. Redacted content is permanently removed from the exported PDF and JPG.
+- **No watermark**: Clean PDFs with no logo or "scanned with" stamp. Every feature works without limits.
+
+## Pages
+
+- [ScanApp – English](https://sim-sung.github.io/scanapp/): product page in English
+- [ScanApp – Polski](https://sim-sung.github.io/scanapp/pl/): product page in Polski
+- [ScanApp – Deutsch](https://sim-sung.github.io/scanapp/de/): product page in Deutsch
+- [ScanApp – Español](https://sim-sung.github.io/scanapp/es/): product page in Español
+- [ScanApp – Français](https://sim-sung.github.io/scanapp/fr/): product page in Français
+- [ScanApp – Português](https://sim-sung.github.io/scanapp/pt/): product page in Português
+- [ScanApp – हिन्दी](https://sim-sung.github.io/scanapp/hi/): product page in हिन्दी
+- [Full description and FAQ (Markdown)](https://sim-sung.github.io/scanapp/llms-full.txt): complete English store description plus FAQ
+
+## Policies
+
+- [Privacy policy (English)](https://sim-sung.github.io/scanapp/privacy/en/)
+- [Privacy policy (Polish)](https://sim-sung.github.io/scanapp/privacy/)
+- [Terms of service (English)](https://sim-sung.github.io/scanapp/terms/en/): also available in 37 languages
+
+## Optional
+
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.ladzinski.scanapp)
+- [Developer page](https://sim-sung.github.io/): Michał Ladziński
