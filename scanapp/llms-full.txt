@@ -4,7 +4,7 @@
 
 - Google Play: https://play.google.com/store/apps/details?id=com.ladzinski.scanapp
 - Website: https://sim-sung.github.io/scanapp/ (also in Polish, German, Spanish, French, Portuguese and Hindi)
-- Developer: Michał Ladziński
+- Developer: Michał Ladziński · mladzin@gmail.com
 - Version: 1.5.1 · Android 7.0+ · free (one small banner ad; optional "Ad-free" subscription)
 
 ScanApp turns your phone into a document scanner for receipts, invoices, contracts, medical results and official letters – and everything stays on your phone.

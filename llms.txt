@@ -41,4 +41,4 @@ Key facts:
 ## Optional
 
 - [Google Play listing](https://play.google.com/store/apps/details?id=com.ladzinski.scanapp)
-- [Developer page](https://sim-sung.github.io/): Michał Ladziński
+- [Developer page](https://sim-sung.github.io/): Michał Ladziński, contact mladzin@gmail.com
